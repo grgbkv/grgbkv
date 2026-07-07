@@ -13,7 +13,7 @@ A production pipeline that discovered, verified and scored partnership-ready sta
 It flagged six funding rounds **4–22 days before public news** — receipts with public links in
 the repo — at roughly 5% of the cost of a naive full-refresh design. Ran on a local scheduler
 first, then migrated to a cloud pipeline on Azure (Container Apps jobs + AI Foundry + Azure
-OpenAI). Ships a runnable, zero-dependency mini-engine (`python3 -m engine`) that replays the
+OpenAI). Ships a runnable, zero-dependency mini-engine that replays the
 mechanism on synthetic data.
 
 **[Financial inclusion 2011–2024 — Global Findex 2025](https://github.com/grgbkv/financial-inclusion-findex-2025)**
