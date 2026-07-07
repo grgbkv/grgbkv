@@ -1,14 +1,35 @@
-# Hey there, I'm Georgy 🐂
-and this repository is an alpha version of my portfolio
+# Georgy Bykov
 
-## About Me
-- 🌱 I’m currently learning data analytics tools in Python
-- 👯 I’m looking to collaborate on advanced analytics project, especially clinical statistics
-- 📫 How to reach me: @grgbkv - discord, telegram, insta
-- 📧  also            georgybkv@gmail.com
-- 🏰 Currently based in Prague, Czech Republic
+Data & business analyst in Prague. I build data products end-to-end — sourcing, verification,
+analysis, delivery — and I care most about numbers that survive checking. Most recently I built
+and operated a 12-country startup-intelligence pipeline during an internship on Microsoft's
+CEE & Central Asia Business Development team.
 
-<!---
-grgbkv/grgbkv is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+## Projects
+
+**[SUDigger — signal-driven startup intelligence](https://github.com/grgbkv/sudigger-showcase)** · [interactive walkthrough](https://grgbkv.github.io/sudigger-showcase/)
+A production pipeline that discovered, verified and scored partnership-ready startups across
+12 countries and published the daily dashboards a BD team actually worked in. It flagged six
+funding rounds **4–22 days before public news** — receipts with public links in the repo — at
+roughly 5% of the cost of a naive full-refresh design. Ships a runnable, zero-dependency
+mini-engine (`python3 -m engine`) that replays the mechanism on synthetic data.
+
+**[Financial inclusion 2011–2024 — Global Findex 2025](https://github.com/grgbkv/financial-inclusion-findex-2025)**
+A balanced-panel analysis of the World Bank's newest Global Findex, validated series-by-series
+against the official aggregates embedded in the data, plus a working paper quantifying four
+aggregation pitfalls that individually bias levels by only 1–2 points — and compound into
+sign-flipped trends. Grew out of my bachelor's thesis; auditing my own earlier version supplied
+the error catalogue.
+
+**[Smartwatch price analysis](https://github.com/grgbkv/smartwatch-price-analysis)**
+An end-to-end pricing analysis whose headline lesson is honesty: removing duplicate-row leakage
+turned an impressive-looking R² ≈ 0.8 into a defensible 0.42, and the write-up explains why the
+smaller number is the better result.
+
+## What I'm aiming for
+
+Roles where data quality is a feature, not an afterthought — data analytics, analytics
+engineering, and applied-AI work. Currently deepening agentic-systems engineering (harness
+design, verification gates, cost-aware LLM pipelines) on top of the analytics foundation.
+
+📫 georgybkv@gmail.com · @grgbkv on Discord / Telegram / Instagram · Prague, Czech Republic
