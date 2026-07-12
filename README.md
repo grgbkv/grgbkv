@@ -13,7 +13,7 @@ A production pipeline that discovers, verifies and scores partnership-ready star
 news. Born as a Microsoft-internship tool, now a universal partnership-intelligence product
 serving cloud-provider partnership teams, VCs and startup-ecosystem programs, with a live
 dashboard (top targets, signals, daily digests, country briefs).
-It flagged six funding rounds **4–22 days before public news** — receipts with public links in
+It flagged eight funding rounds **4–69 days before public news** — receipts with public links in
 the repo — at roughly 5% of the cost of a naive full-refresh design. Ran on a local scheduler
 first, then migrated to a cloud pipeline on Azure (Container Apps jobs + AI Foundry + Azure
 OpenAI). Ships a runnable, zero-dependency mini-engine that replays the
