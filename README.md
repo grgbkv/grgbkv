@@ -8,8 +8,11 @@ Enterprise Partner Solutions team in Central and Eastern Europe and Central Asia
 ## Projects
 
 **[SUDigger — signal-driven startup intelligence](https://github.com/grgbkv/sudigger-showcase)** · [interactive walkthrough](https://grgbkv.github.io/sudigger-showcase/)
-A production pipeline that discovered, verified and scored partnership-ready startups across
-12 countries and published the daily dashboards the partner-solutions team actually worked in.
+A production pipeline that discovers, verifies and scores partnership-ready startups across
+12 countries — 4,985 companies tracked, funding rounds surfaced up to 69 days before public
+news. Born as a Microsoft-internship tool, now a universal partnership-intelligence product
+serving cloud-provider partnership teams, VCs and startup-ecosystem programs, with a live
+dashboard (top targets, signals, daily digests, country briefs).
 It flagged six funding rounds **4–22 days before public news** — receipts with public links in
 the repo — at roughly 5% of the cost of a naive full-refresh design. Ran on a local scheduler
 first, then migrated to a cloud pipeline on Azure (Container Apps jobs + AI Foundry + Azure
