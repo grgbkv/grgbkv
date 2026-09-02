@@ -1,8 +1,8 @@
 # Georgy Bykov
 
-Data & business analyst in Prague. I build data products end-to-end — sourcing, verification,
+Data & business analyst in Prague. I build data products end-to-end: sourcing, verification,
 analysis, delivery — and I care most about numbers that survive checking. Most recently I built
-and operated a 12-country startup-intelligence pipeline during an internship with Microsoft's
+and operated a 12-country startup intelligence pipeline during an internship with Microsoft's
 Enterprise Partner Solutions team in Central and Eastern Europe and Central Asia.
 
 ## Projects
