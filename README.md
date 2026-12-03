@@ -9,15 +9,15 @@ Enterprise Partner Solutions team in Central and Eastern Europe and Central Asia
 
 **[SUDigger — signal-driven startup intelligence](https://github.com/grgbkv/sudigger-showcase)** — [interactive walkthrough](https://grgbkv.github.io/sudigger-showcase/)
 A production pipeline that discovers, verifies and scores partnership-ready startups across
-12 countries — 5,600+ companies tracked, funding rounds surfaced up to 107 days before public
-news. Born as a Microsoft-internship tool, now a universal partnership-intelligence product
-serving cloud-provider partnership teams, VCs and startup-ecosystem programs, with a live
-dashboard (top targets, signals, daily digests, country briefs).
-It flagged ten funding rounds **4–107 days before public news** — receipts with public links in
-the repo, and the near-misses it did *not* claim — at roughly 5% of the LLM calls a naive
-full-refresh design would make. Since the internship it has run unattended: 649 companies and
-both record-length catches added with nobody watching, on an Azure Container Apps job with a
-Static Web App dashboard.
+12 countries — 5,400+ geo-verified companies tracked. Born as a Microsoft-internship tool, now a
+universal partnership-intelligence product serving cloud-provider partnership teams, VCs and
+startup-ecosystem programs, with a live dashboard (top targets, signals, daily digests, country
+briefs).
+When a round is announced in the region, the company is often already on the list: **98 of the
+203 rounds** it picked up between September and November 2026. It does not predict who raises
+next, and the repo publishes the test that shows it, next to the examples and the candidates it
+did *not* claim. It runs at roughly 5% of the LLM calls a naive full-refresh design would make,
+as an Azure Container Apps job with a Static Web App dashboard.
 
 **[Financial inclusion 2011–2024 — Global Findex 2025](https://github.com/grgbkv/financial-inclusion-findex-2025)**
 A balanced-panel analysis of the World Bank's newest Global Findex, validated series-by-series
