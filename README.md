@@ -24,7 +24,12 @@ A balanced-panel analysis of the World Bank's newest Global Findex, validated se
 against the official aggregates embedded in the data, plus a working paper quantifying four
 aggregation pitfalls that individually bias levels by only 1–2 points — and compound into
 sign-flipped trends. Grew out of my bachelor's thesis; auditing my own earlier version supplied
-the error catalogue.
+the error catalogue. On top of it ran an autonomous, pre-registered research loop: **282
+experiments** over five survey waves and 144,000 individual responses, each kept or discarded by a
+rule fixed before it ran — more than half discarded. Its sharpest lesson was about precision: a
+population-weighted cross-country correlation carries the information of about seven countries.
+The loop is now closed; its successor asks *causal* questions (difference-in-differences on dated
+legal reforms, negative controls, discontinuities) — to be continued.
 
 **[Smartwatch price analysis](https://github.com/grgbkv/smartwatch-price-analysis)**
 An end-to-end pricing analysis whose headline lesson is honesty: removing duplicate-row leakage
