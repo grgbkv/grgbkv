@@ -26,7 +26,11 @@ Then I had an AI agent run 282 experiments on the same data, under rules I set. 
 
 [Repo](https://github.com/grgbkv/smartwatch-price-analysis)
 
-Can you predict a smartwatch's price from its specs? My first model seemed to, with an R² of about 0.8. Then I found that 21% of the rows were duplicates, so it was being tested on watches it had already seen. Without them, it explains somewhere between 20% and 40% of the differences in price.
+How much of a smartwatch's price can you explain from its spec sheet? I took 379 listings from Kaggle, with each watch's brand, screen, battery life, water resistance and connectivity. Almost everything was stored as text, so I cleaned it first. Then I compared four models with simply guessing the average price.
+
+An early version looked great. It had an R² of about 0.8, so it seemed to explain 80% of the differences in price. Then I found that one row in five was an exact copy of another. The same watches were in the data the model learned from and in the data I tested it on, so it could remember prices instead of predicting them.
+
+Without the copies, the best model is off by $76 on average. Guessing the average price is off by $121, so the spec sheet does help, but even with the brand included it explains only 20% to 40% of the differences. The clearest pattern is the brand itself: Suunto, Casio and Garmin watches average $450 to $550, while Xiaomi, Amazfit and Realme stay under $200 with broadly similar specs.
 
 ## What I'm looking for
 
