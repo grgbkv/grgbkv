@@ -21,9 +21,9 @@ as an Azure Container Apps job with a Static Web App dashboard.
 
 **[Financial inclusion 2011–2024 — Global Findex 2025](https://github.com/grgbkv/financial-inclusion-findex-2025)**
 A balanced-panel analysis of the World Bank's newest Global Findex, validated series-by-series
-against the official aggregates embedded in the data, plus a working paper quantifying four
-aggregation pitfalls that individually bias levels by only 1–2 points — and compound into
-sign-flipped trends. Grew out of my bachelor's thesis; auditing my own earlier version supplied
+against the official aggregates embedded in the data, plus a working paper on four easy mistakes
+with this dataset. Alone, they shift a number by anything from one point to eleven; combined, they
+can reverse a trend. Grew out of my bachelor's thesis; auditing my own earlier version supplied
 the error catalogue. On top of it ran an autonomous, pre-registered research loop: **282
 experiments** over five survey waves and 144,000 individual responses, each kept or discarded by a
 rule fixed before it ran — more than half discarded. Its sharpest lesson was about precision: a
